@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header, section, article, footer {
+    margin: 15px;
+    padding: 15px;
+}
+
+header {
+    background-color: rgb(146, 22, 123);
+}
+
+#art1 {
+    background-color: rgb(83, 157, 210);
+}
+
+#art2 {
+    background-image: url("fondo.jpg");
+    background-size: cover;
+    background-position: center;
+    color: rgb(0, 0, 0);
+}
+
+footer {
+    background-color: rgb(244, 86, 86);
+}
+
+#enlaces {
+    background-color: #06c8ce;
+}
+
+#enlaces ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+#enlaces li {
+    margin: 5px 0;
+}
+
+#enlaces a {
+    text-decoration: none;
+    color: rgb(67, 67, 181);
+}

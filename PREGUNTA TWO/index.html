@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Libros</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Tienda de Libros</h1>
+
+    <form id="formCuenta" onsubmit="return validarFormulario()">
+        <label>Nombre:</label><br>
+        <input type="text" id="nombre"><br><br>
+
+        <label>Apellidos:</label><br>
+        <input type="text" id="apellidos"><br><br>
+
+        <label>Teléfono (formato xxx xxxxxxx):</label><br>
+        <input type="text" id="telefono" placeholder="Solo 10 digitos"><br><br>
+
+        <label>Contraseña:</label><br>
+        <input type="password" id="password"><br><br>
+
+        <label>Áreas de interés:</label><br>
+        <select id="area">
+            <option value="">Selecciona una opción</option>
+            <option value="Lenguaje">Lenguaje</option>
+            <option value="arte">Arte</option>
+            <option value="historia">Historia</option>
+            <option value="ciencias">Ciencias</option>
+            <option value="matematicas">Matematicas</option>
+        </select><br><br>
+
+        <label>Fecha de nacimiento:</label><br>
+        <input type="date" id="fecha"><br><br>
+
+        <label>
+            <input type="checkbox" id="acepto"> Acepto los términos de protección de datos
+        </label><br><br>
+
+        <button type="submit">Agregar</button>
+    </form>
+
+    <hr>
+
+    <h2>Lista de Libros</h2>
+
+    <form id="formLibros" onsubmit="return calcularTotal()">
+        <label>Selecciona un libro:</label><br>
+        <select id="libro">
+            <option value="">Selecciona un libro</option>
+            <option value="El Principito">El Principito</option>
+            <option value="Cien Años de Soledad">Cien Años de Soledad</option>
+            <option value="Don Quijote de la Mancha">Don Quijote de la Mancha</option>
+            <option value="1984">1984</option>
+            <option value="La Odisea">La Odisea</option>
+        </select><br><br>
+
+        <label>Precio (solo números con 2 decimales):</label><br>
+        <input type="number" id="precio" step="0.01"><br><br>
+
+        <label>IVA:</label><br>
+        <select id="iva">
+            <option value="0.10">Reducido (10%)</option>
+            <option value="0.21">Normal (21%)</option>
+        </select><br><br>
+
+        <label>Total con IVA:</label><br>
+        <input type="text" id="resultado" readonly><br><br>
+
+        <button type="submit">Calcular</button>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
